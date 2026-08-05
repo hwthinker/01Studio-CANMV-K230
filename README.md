@@ -37,11 +37,14 @@ Berbeda dengan board ESP32 yang diprogram lewat Arduino IDE, K230 menjalankan **
 
 Firmware K230 berupa berkas *image* kartu SD, bukan berkas `.bin` seperti ESP32.
 
-1. Buka halaman rilis resmi: <https://github.com/kendryte/k230_canmv/releases>
+1. Buka halaman rilis resmi: <https://github.com/kendryte/canmv_k230/releases>
 2. Unduh arsip yang namanya diawali **`CanMV-K230_micropython`** (berekstensi `.gz`). Pilih varian yang cocok dengan board Anda — untuk 01Studio CanMV K230 pakai berkas bertanda `01studio`.
 3. Ekstrak arsipnya sampai Anda mendapat berkas **`sysimage-sdcard.img`**. Berkas inilah yang ditulis ke kartu SD.
 
 Kalau Anda punya paket resource resmi 01Studio, berkas `.img`-nya juga tersedia di folder `03-Firmware & Image` (di dalam arsip RAR) sehingga tidak perlu mengunduh dari GitHub.
+
+> **Catatan**
+> `kendryte/k230_canmv` (urutan katanya kebalik) adalah repo **lama yang sudah di-archive** — pengembangannya sudah pindah total ke `kendryte/canmv_k230`.
 
 ## 2. Tulis Image ke Kartu microSD
 
@@ -220,5 +223,5 @@ Contoh di `sdcard/examples/` kadang tertinggal versi dibanding wiki, jadi kalau 
 
 - **Wiki resmi 01Studio CanMV K230**: <https://wiki.01studio.cc/en/docs/canmv_k230/>
 - **Getting Started (pemasangan image & IDE)**: <https://wiki.01studio.cc/en/docs/canmv_k230/getting_start/image>
-- **Rilis firmware CanMV K230**: <https://github.com/kendryte/k230_canmv/releases>
+- **Rilis firmware CanMV K230**: <https://github.com/kendryte/canmv_k230/releases>
 - **Dokumentasi Kendryte K230 CanMV**: <https://www.kendryte.com/k230_canmv/en/main/>
