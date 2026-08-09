@@ -1,5 +1,23 @@
 # 01Studio CanMV K230 — Setup CanMV IDE, MicroPython, dan Kamera AI
 
+<!-- hwthinker-store-links -->
+
+## Beli boardnya & tutorial lengkap
+
+**Board yang dipakai di repo ini tersedia di HwThinker Store:**
+
+- [01Studio CanMV-K230 Dual Core 64 bit RISC-V 6-TOPS 6T NPU AI…](https://hwthinker.com/produk/5ad4bf8a-3ea3-46f5-bbf4-bcb74201f127)
+- [CanMV K230 AI Dual Core 64 bit RISC-V 6-TOPS 6T NPU Development Board…](https://hwthinker.com/produk/1f293780-bba1-4a9c-a547-aa91c3d274b7)
+
+**Tutorial lengkap — langkah bergambar, troubleshooting, dan kode yang sudah diuji:**
+
+- [01Studio CanMV K230 — Setup CanMV IDE, MicroPython, dan Kamera AI](https://hwthinker.com/tutorials/01studio-canmv-k230)
+
+Butuh bantuan pemasangan? Sapa kami lewat live chat di [hwthinker.com](https://hwthinker.com) — barang dikirim dari Surabaya, sudah diuji sebelum dikemas.
+
+<!-- /hwthinker-store-links -->
+
+
 ![intro3](./assets/intro3-canmv-k230.jpg)
 
 Temukan inovasi terkini dengan 01Studio CanMV K230, modul AI vision berbasis chip K230 terbaru dari Canaan Technology, yang memiliki performa hingga 13,7 kali lipat lebih kuat dibandingkan pendahulunya, K210! Dengan ukuran yang hanya sebesar kartu nama, modul ini dirancang untuk memudahkan Anda mengeksplorasi berbagai aplikasi AI vision.
